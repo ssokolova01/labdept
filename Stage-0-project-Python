@@ -22,3 +22,5 @@ Data_csv = df.to_csv('data.csv', index= True)
 #Read the CSV file and use the first column as index 
 df = pd.read_csv("data.csv", index_col=0)
 print(df)
+
+
